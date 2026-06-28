@@ -1,0 +1,17 @@
+{
+  "package_id": "dev.g2netscanner.plugin",
+  "edition": "202601",
+  "name": "Net Scanner",
+  "version": "0.4.0",
+  "min_app_version": "2.0.0",
+  "min_sdk_version": "0.0.10",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Scans your Wi-Fi network from the phone to detect new devices and show alerts on glasses.",
+      "whitelist": []
+    }
+  ],
+  "supported_languages": ["en"]
+}
